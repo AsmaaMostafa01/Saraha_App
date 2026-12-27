@@ -1,0 +1,5 @@
+/SarahaApp/config/.env.development
+/SarahaApp/config/.env.production
+node_modules
+/SarahaApp/node_modules
+uploads
